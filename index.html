@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DEEP SEA | ToDo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ocean-background" id="ocean-background" aria-hidden="true">
+    <div class="ocean-glow"></div>
+    <div class="current-layer">
+      <div class="current current-one"></div>
+      <div class="current current-two"></div>
+      <div class="current current-three"></div>
+      <div class="current current-four"></div>
+      <div class="current current-five"></div>
+    </div>
+    <div class="ocean-particles">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <div id="water-tint"></div>
+    <div id="ocean-bubbles"></div>
+    <div id="fish-container"></div>
+  </div>
+
+  <main class="app">
+    <header class="header">
+      <div>
+        <p class="eyebrow">YOUR DAILY JOURNEY</p>
+        <h1>DEEP <span>SEA.</span></h1>
+        <p class="header-description">今日のタスクを、一つずつクリアしよう。</p>
+      </div>
+      <div class="header-mark">OCEAN<br>PROJECT</div>
+    </header>
+
+    <div class="main-layout">
+      <section class="progress-section">
+        <div class="section-heading">
+          <span class="section-number">01</span>
+          <span>YOUR PROGRESS</span>
+        </div>
+
+        <div class="progress-stage">
+          <div class="sphere-shadow"></div>
+          <div class="progress-sphere" id="progress-sphere">
+            <div class="sphere-liquid" id="sphere-liquid"></div>
+            <div class="sphere-shine"></div>
+            <div class="sphere-reflection"></div>
+            <div class="sphere-percentage">
+              <span id="progress-percent">0</span><small>%</small>
+            </div>
+          </div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+        </div>
+
+        <div class="progress-information">
+          <p class="progress-label">COMPLETION RATE</p>
+          <div class="progress-divider"></div>
+          <p class="completed-text">
+            COMPLETED
+            <strong id="completed-count">0 / 0</strong>
+          </p>
+        </div>
+      </section>
+
+      <section class="todo-section">
+        <div class="section-heading">
+          <span class="section-number">02</span>
+          <span>YOUR TASKS</span>
+        </div>
+
+        <div class="todo-panel">
+          <div class="todo-panel-header">
+            <div>
+              <h2>Today's Tasks</h2>
+              <p>やるべきことを整理しよう。</p>
+            </div>
+            <div class="task-count">
+              <span id="task-total">0</span>
+              <small>TASKS</small>
+            </div>
+          </div>
+
+          <div class="color-control">
+            <span class="color-label">OCEAN COLOR</span>
+            <button id="color-change-button" type="button">水の色：初期カラー</button>
+          </div>
+
+          <form id="todo-form" class="todo-form">
+            <input type="text" id="todo-input" placeholder="新しいタスクを入力..."
+              maxlength="100" autocomplete="off" required>
+            <button type="submit" class="add-button" aria-label="タスクを追加">＋</button>
+          </form>
+
+          <div class="list-heading">
+            <span>MY LIST</span>
+            <span class="list-decoration">────────</span>
+          </div>
+
+          <ul id="todo-list" class="todo-list"></ul>
+          <p id="empty-message" class="empty-message">
+            まだタスクがありません。<br>新しいタスクを追加してみましょう。
+          </p>
+        </div>
+        <p class="bottom-note">SMALL STEPS MAKE A BIG CHANGE.</p>
+      </section>
+    </div>
+
+    <footer class="footer">
+      <span>DEEP SEA TASK MANAGER</span>
+      <span>KEEP MOVING FORWARD.</span>
+    </footer>
+  </main>
+</body>
+</html>
